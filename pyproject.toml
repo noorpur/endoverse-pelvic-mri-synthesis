@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endoverse-pelvic-mri-world-model"
+version = "0.10.0"
+description = "EndoVerse v10 polished MacBook M2 pelvic MRI synthesis project"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.31",
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "scikit-image>=0.21",
+  "scikit-learn>=1.3",
+  "nibabel>=5.1",
+  "tqdm>=4.66",
+  "torch>=2.2"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

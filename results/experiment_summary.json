@@ -1,0 +1,70 @@
+{
+  "dataset_sizes": {
+    "train": 497,
+    "val": 186,
+    "test": 175
+  },
+  "cache_path": "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/results/cache/v10_pairs_T1FS_to_T2FS_size160_ctx3_subjects24.npz",
+  "best_model_path": "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/results/models/best_model.pt",
+  "metrics_path": "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/results/metrics.csv",
+  "history_path": "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/results/history.csv",
+  "predictions_path": "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/results/predictions_test.csv",
+  "figures_dir": "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/figures",
+  "figures": [
+    "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/figures/training_curves.png",
+    "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/figures/translation_grid.png",
+    "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/figures/error_map_grid.png",
+    "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/figures/latent_embedding_pca.png",
+    "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/figures/baseline_comparison_grid.png",
+    "/Users/noorulainzahra/Downloads/EndoVerse_pelvic_mri_world_model_repo/figures/best_case_gallery.png"
+  ],
+  "split_manifest": {
+    "train": [
+      "D2-001",
+      "D2-002",
+      "D2-003",
+      "D2-004",
+      "D2-005",
+      "D2-007",
+      "D2-008",
+      "D2-009",
+      "D2-010",
+      "D2-013",
+      "D2-021",
+      "D2-022",
+      "D2-023",
+      "D2-024"
+    ],
+    "val": [
+      "D2-011",
+      "D2-012",
+      "D2-015",
+      "D2-017",
+      "D2-018"
+    ],
+    "test": [
+      "D2-006",
+      "D2-014",
+      "D2-016",
+      "D2-019",
+      "D2-025"
+    ]
+  },
+  "test_metrics": {
+    "mae": 0.07840735297117915,
+    "ssim": 0.46999231704236666,
+    "psnr": 17.96282345126249
+  },
+  "baseline_metrics": {
+    "identity_source": {
+      "mae": 0.17378785039697375,
+      "ssim": 0.23302350681785255,
+      "psnr": 12.177038653124635
+    },
+    "linear_intensity_matched_source": {
+      "mae": 0.10149468719959259,
+      "ssim": 0.2894223593970292,
+      "psnr": 16.953486149559286
+    }
+  }
+}

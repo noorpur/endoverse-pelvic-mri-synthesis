@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "EndoVerse: Pelvic MRI World Model for Cross-Sequence Generation"
+message: "If this repository is used, please cite the dataset and model references listed in the README."
+authors:
+  - family-names: Zahra
+    given-names: Noor Ul Ain
